@@ -124,6 +124,7 @@
           <div class="video-frame">
             <video controls playsinline preload="metadata" aria-label="Video mô phỏng chuyển động Brown trong hộp đóng kín">
               <source src="{{ url_for('static', path='/video/brownian_closed_box.mp4') }}" type="video/mp4">
+              <source src="{{ url_for('static', path='/video/brownian_closed_box_10min.mp4') }}" type="video/mp4">
               Trình duyệt của bạn không hỗ trợ phát video HTML5.
             </video>
           </div>
@@ -578,8 +579,9 @@
     </div>
   </div>
 
+  <textarea id="health-3d-data" hidden>{{ health_3d_data | safe }}</textarea>
   <script>
-    const HEALTH_3D = {{ health_3d_data | safe }};
+    const HEALTH_3D = JSON.parse(document.getElementById("health-3d-data").value);
     let currentStockRecords = [];
     let lastStockPayload = null;
     let lastCholPayload = null;
@@ -911,7 +913,7 @@
     document.getElementById("btn-stock-csv").addEventListener("click", exportFilteredCsv);
     document.getElementById("btn-stock-reset").addEventListener("click", () => {
       document.getElementById("s-start").value = 1;
-      document.getElementById("s-end").value = {{ total_days }};
+      document.getElementById("s-end").value = document.getElementById("s-end").max;
       document.getElementById("s-chart-type").value = "line_ma";
       document.getElementById("s-trend").value = "all";
       document.getElementById("s-ma").value = 10;
