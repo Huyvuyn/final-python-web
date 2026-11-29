@@ -1,0 +1,129 @@
+:root {
+  --raw-blue-950: #0B1120;
+  --raw-blue-900: #1E3A8A;
+  --raw-blue-800: #1E40AF;
+  --raw-blue-600: #2563EB;
+  --raw-blue-500: #3B82F6;
+  --raw-blue-400: #60A5FA;
+  --raw-blue-100: #DBEAFE;
+  --raw-blue-50: #EFF6FF;
+
+  --raw-slate-950: #020617;
+  --raw-slate-900: #0F172A;
+  --raw-slate-800: #1E293B;
+  --raw-slate-700: #334155;
+  --raw-slate-600: #475569;
+  --raw-slate-500: #64748B;
+  --raw-slate-400: #94A3B8;
+  --raw-slate-300: #CBD5E1;
+  --raw-slate-200: #E2E8F0;
+  --raw-slate-100: #F1F5F9;
+  --raw-slate-50: #F8FAFC;
+  --raw-white: #FFFFFF;
+
+  --raw-amber-700: #B45309;
+  --raw-amber-600: #D97706;
+  --raw-amber-400: #FBBF24;
+  --raw-amber-100: #FEF3C7;
+
+  --raw-green-700: #15803D;
+  --raw-green-400: #4ADE80;
+  --raw-green-100: #DCFCE7;
+
+  --raw-red-600: #DC2626;
+  --raw-red-400: #F87171;
+  --raw-red-100: #FEE2E2;
+
+  --raw-sky-700: #0369A1;
+  --raw-sky-400: #38BDF8;
+  --raw-sky-100: #E0F2FE;
+
+  --color-bg: var(--raw-slate-50);
+  --color-surface: var(--raw-white);
+  --color-surface-subtle: var(--raw-slate-100);
+  --color-surface-elevated: var(--raw-white);
+  --color-nav-bg: rgba(248, 250, 252, 0.88);
+  --color-text: var(--raw-slate-900);
+  --color-text-secondary: var(--raw-slate-600);
+  --color-text-heading: var(--raw-slate-950);
+  --color-border: var(--raw-slate-200);
+  --color-border-strong: var(--raw-slate-300);
+  --color-primary: var(--raw-blue-800);
+  --color-primary-hover: var(--raw-blue-900);
+  --color-on-primary: var(--raw-white);
+  --color-primary-soft: var(--raw-blue-50);
+  --color-primary-border: var(--raw-blue-100);
+  --color-accent: var(--raw-amber-600);
+  --color-accent-soft: var(--raw-amber-100);
+  --color-accent-text: var(--raw-amber-700);
+  --color-success: var(--raw-green-700);
+  --color-success-soft: var(--raw-green-100);
+  --color-danger: var(--raw-red-600);
+  --color-danger-soft: var(--raw-red-100);
+  --color-info: var(--raw-sky-700);
+  --color-info-soft: var(--raw-sky-100);
+  --color-ring: var(--raw-blue-600);
+  --color-scrim: rgba(15, 23, 42, 0.78);
+
+  --font-sans: "Be Vietnam Pro", "Noto Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.06);
+  --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.14);
+
+  --motion-fast: 140ms cubic-bezier(0.2, 0, 0, 1);
+  --motion-base: 220ms cubic-bezier(0.2, 0, 0, 1);
+
+  --icon-sm: 16px;
+  --icon-md: 20px;
+  --nav-height: 68px;
+}
+
+[data-theme="dark"] {
+  --color-bg: var(--raw-blue-950);
+  --color-surface: #111827;
+  --color-surface-subtle: var(--raw-slate-800);
+  --color-surface-elevated: #172033;
+  --color-nav-bg: rgba(11, 17, 32, 0.88);
+  --color-text: var(--raw-slate-50);
+  --color-text-secondary: var(--raw-slate-400);
+  --color-text-heading: var(--raw-white);
+  --color-border: var(--raw-slate-800);
+  --color-border-strong: var(--raw-slate-700);
+  --color-primary: var(--raw-blue-500);
+  --color-primary-hover: var(--raw-blue-400);
+  --color-on-primary: var(--raw-slate-950);
+  --color-primary-soft: rgba(59, 130, 246, 0.16);
+  --color-primary-border: rgba(96, 165, 250, 0.3);
+  --color-accent: var(--raw-amber-400);
+  --color-accent-soft: rgba(251, 191, 36, 0.16);
+  --color-accent-text: var(--raw-amber-400);
+  --color-success: var(--raw-green-400);
+  --color-success-soft: rgba(74, 222, 128, 0.15);
+  --color-danger: var(--raw-red-400);
+  --color-danger-soft: rgba(248, 113, 113, 0.15);
+  --color-info: var(--raw-sky-400);
+  --color-info-soft: rgba(56, 189, 248, 0.15);
+  --color-ring: var(--raw-blue-400);
+  --color-scrim: rgba(2, 6, 23, 0.86);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 20px 44px rgba(0, 0, 0, 0.55);
+}
